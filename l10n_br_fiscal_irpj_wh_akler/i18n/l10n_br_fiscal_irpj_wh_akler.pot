@@ -1,0 +1,37 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_br_fiscal_irpj_wh_akler
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_br_fiscal_irpj_wh_akler
+#: model:ir.model,name:l10n_br_fiscal_irpj_wh_akler.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: l10n_br_fiscal_irpj_wh_akler
+#: model:ir.model,name:l10n_br_fiscal_irpj_wh_akler.model_l10n_br_fiscal_tax
+msgid "Fiscal Tax"
+msgstr ""
+
+#. module: l10n_br_fiscal_irpj_wh_akler
+#: model:ir.model.fields,field_description:l10n_br_fiscal_irpj_wh_akler.field_res_company__l10n_br_irpj_wh_base_full_value
+msgid "IRPJ WH Base Without Discount"
+msgstr ""
+
+#. module: l10n_br_fiscal_irpj_wh_akler
+#: model:ir.model.fields,help:l10n_br_fiscal_irpj_wh_akler.field_res_company__l10n_br_irpj_wh_base_full_value
+msgid ""
+"When enabled, the unconditional discount (desconto incondicional) is not "
+"deducted from the IRPJ WH (IRRF) tax base, so the withholding is calculated "
+"over the full invoiced value instead of the net value."
+msgstr ""
