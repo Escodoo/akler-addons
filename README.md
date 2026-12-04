@@ -17,7 +17,12 @@ Akler Odoo Addons
 
 [//]: # (addons)
 
-This part will be replaced when running the oca-gen-addons-table script from OCA/maintainer-tools.
+Available addons
+----------------
+addon | version | maintainers | summary
+--- | --- | --- | ---
+[l10n_br_coa_akler](l10n_br_coa_akler/) | 16.0.1.0.0 |  | Plano de Contas - Akler
+[l10n_br_fiscal_irpj_wh_akler](l10n_br_fiscal_irpj_wh_akler/) | 16.0.1.0.0 |  | IRPJ WH Base - Akler
 
 [//]: # (end addons)
 
